@@ -2,7 +2,9 @@
 
 **BEFORE is an interactive archive of four projects I built in 2026. Each chapter puts one decision back in your hands.**
 
-[Try the four decisions](#try-the-four-decisions) · [Follow the numbers](#how-one-extra-kit-brings-in-18-buyers) · [Explore the code](#how-it-works) · [Run locally](#run-locally)
+**[Run live on Railway](https://before-production-8282d6f2.up.railway.app/)**
+
+[Try the four decisions](#try-the-four-decisions) · [Follow the numbers](#how-one-extra-kit-brings-in-18-buyers) · [Explore the code](#how-it-works) · [Run locally](#run-locally) · [Run live](https://before-production-8282d6f2.up.railway.app/)
 
 One click brings **18 buyers** into a group order. Another approves a substitute teacher and leaves the number of covered classes **exactly where it was**.
 
